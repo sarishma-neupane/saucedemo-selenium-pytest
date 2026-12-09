@@ -1,5 +1,7 @@
 # SauceDemo Automation Project
 
+![Selenium Tests](https://github.com/sarishma-neupane/saucedemo-selenium-pytest/actions/workflows/selenium-tests.yml/badge.svg)
+
 Automated UI tests for SauceDemo using Python, Selenium, and Pytest with Page Object Model (POM).
 
 ## Tech Stack

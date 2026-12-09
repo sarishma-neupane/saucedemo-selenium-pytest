@@ -16,6 +16,10 @@ def setup_and_teardown(request):
             "credentials_enable_service": False,
             "profile.password_manager_enabled": False
         })
+        if os.getenv("CI") == "true":
+            options.add_argument("--headless=new")
+            options.add_argument("--no-sandbox")
+            options.add_argument("--disable-dev-shm-usage")
         driver=webdriver.Chrome(options=options)
     elif browser.lower()=="edge":
         driver=webdriver.Edge()
